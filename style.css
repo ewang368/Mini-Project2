@@ -1,0 +1,42 @@
+
+body {        /*page styling with font and margin */
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1 { /*centers the page title*/
+    text-align: center;
+}
+
+.section { /* shared styling for sections (upload box, filters, sorting area) */
+    border: 1px solid gray;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+#main { /* Main layout container for course list + details (side-by-side) */
+    display: flex;
+    gap: 20px;
+}
+
+#courseList, #courseDetails {   /* styling for the course list and details panels */
+    flex: 1;
+    border: 1px solid #888;
+    min-height: 400px;
+    padding: 10px;
+}
+
+.course-item { /* Individual course items in the list */
+    padding: 6px;
+    border-bottom: 1px solid #ccc;
+    cursor: pointer;
+}
+
+.course-item:hover {
+    background-color: #eee; /* Highlight a course when hovering */
+}
+
+#errorBox { /*error message for invald JSON file*/
+    color: red;
+    margin-top: 4px;
+}

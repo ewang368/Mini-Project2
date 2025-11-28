@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Course Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Course Explorer</h1> <!-- main page title -->
+
+<div class="section"> <!-- section for uploading JSON file -->
+    <label>Select Course JSON File:</label>
+    <input type="file" id="fileInput" accept=".json"> <!-- file input used to upload course data -->
+    <div id="errorBox"></div>
+</div>
+
+<!-- section containing all course filter dropdowns -->
+<div class="section" id="filterBar">
+    <h2>Filters</h2>
+
+    <label>Department:</label>
+    <select id="departmentFilter"></select>
+
+    <label>Level:</label>
+    <select id="levelFilter"></select>
+
+    <label>Credits:</label>
+    <select id="creditsFilter"></select>
+
+    <label>Instructor:</label>
+    <select id="instructorFilter"></select>
+
+    <label>Semester:</label>
+    <select id="semesterFilter"></select>
+</div>
+
+<div class="section"> <!-- section for sorting options -->
+    <h2>Sorting</h2>
+    <select id="sortSelect">
+        <option value="">Select Sorting</option>
+
+        <!-- Title sorting -->
+        <option value="title-asc">Title (A -> Z)</option>
+        <option value="title-desc">Title (Z -> A)</option>
+
+        <!--  Course ID sorting -->
+        <option value="id-asc">Course ID (A -> Z)</option>
+        <option value="id-desc">Course ID (Z -> A)</option>
+
+        <!--  Semester sorting -->
+        <option value="semester-earliest">Semester(Earliest First)</option>
+        <option value="semester-latest">Semester(Latest First)</option>
+    </select>
+</div>
+<!-- main content area: list on the left, details on the right -->
+<div id="main">
+    <div id="courseList"></div>    <!-- list of all courses (filtered + sorted) -->
+    <div id="courseDetails"></div>  <!-- detailed information about the selected course -->
+</div>
+
+<script src="script.js"></script> <!--javascript file called script used for functionality-->
+</body>
+</html>
